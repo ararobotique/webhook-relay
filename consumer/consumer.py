@@ -48,7 +48,6 @@ while True:
             JENKINS_URL,
             headers=headers,
             data=json.dumps(payload),
-            verify=False
         )
         print(resp.text)
 
